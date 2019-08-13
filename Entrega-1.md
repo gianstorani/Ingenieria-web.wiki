@@ -3,7 +3,7 @@
 # ENTREGA 1
 
 ## **Justificación del Proyecto:**
-El objetivo del proyecto es brindar un medio para conectar a las personas que necesitan disponer de un bien por un corto período de tiempo, con particulares o empresas que puedan satisfacer esa demanda. Así, la comunidad permitirá realizar operaciones de alquiler sobre cualquier bien mueble o inmueble que sea legal hacerlo y no requiera permisos muy específicos, como ser vehículos o armas de fuego.
+El objetivo del proyecto es brindar un medio para conectar a las personas que necesitan disponer de un bien por un corto período de tiempo, con particulares o empresas que puedan satisfacer esa demanda. Así, la comunidad permitirá realizar operaciones de alquiler sobre cualquier bien mueble que sea legal hacerlo y no requiera permisos muy específicos, como ser vehículos o armas de fuego.
 
 Ofertante y demandante son los que pactarán las características del alquiler (precio, plazo y especificaciones adicionales), y se preverá moderación y sanciones para quien no cumpla con lo acordado o hagan un uso inapropiado de la comunidad. El ofertante también deberá declarar previamente un valor total del objeto en caso de ruptura o perdida.
 
@@ -57,6 +57,17 @@ Ofertante y demandante son los que pactarán las características del alquiler (
 <p>* El comprador debe trasladarse hasta el local comercial de la empresa.</p>
 <p>* Los precios suelen ser más elevados que en alternativas online, por los costos asociados al mantenimiento de un local y de emplear vendedores.</p>
 <p>* Por razones de espacio, la variedad de productos en oferta es limitada.</p>
+
+<p>3. Publicidad en medios de comunicación tradicionales, como ser programas de televisión de aire y cable, radio AM/FM o diarios en formato papel.</p>
+
+**<p>VENTAJAS:</p>**
+<p>* La televisión tiene un alcance masivo.</p>
+<p>* Otros medios, como el diario o la radio, son más consumidos por personas de mayor edad. Esto puede ser ventajoso para negocios que alquilen productos para ese mercado.</p>
+
+**<p>DESVENTAJAS:</p>**
+<p>* La cantidad de personas que leen diarios en formato papel o escuchan radios
+radio y diarios.</p>
+<p>* Aquellos con mayor llegada (TV) llevan asociados elevados costos para publicitar.</p>
 
 ## **Identificación de usuarios**
 ### **Clases de usuarios**
