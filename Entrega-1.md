@@ -29,9 +29,9 @@ Ofertante y demandante son los que pactarán las características del alquiler (
 
 **<p>DESVENTAJAS:</p>**
 
-1.	Limitada variedad de artículos, se utiliza mayormente para compra/venta de bienes usados.
-2.	Algunos vendedores no publican información suficiente.
-3.	Poca variedad de filtros para búsqueda.
+<p>* Limitada variedad de artículos, se utiliza mayormente para compra/venta de bienes usados.</p>
+<p>* Algunos vendedores no publican información suficiente.</p>
+<p>* Poca variedad de filtros para búsqueda.</p>
 
 <p>3. Hacemos una mención a la aplicación “Rent4me”, que se encuentra disponible en appstore y google playstore pero no pudimos ver cómo funciona ya que permite una distancia máxima de búsqueda de 999km y no hay ningún artículo publicado en ese rango de distancia.</p>
 
@@ -73,3 +73,5 @@ Ofertante y demandante son los que pactarán las características del alquiler (
 
 ## **Escenarios de uso**
 1. Un negocio desea ofrecer su producto en el sitio. Con un usuario previamente logueado, genera una “Nueva Publicación” en la que indica un título, descripción, precio, categorías, imágenes y condiciones de alquiler. También se debe indicar hasta cuándo estará activo el anuncio y tiene la posibilidad de destacar el anuncio (función paga).
+2. Un potencial comprador desea compara distintas alternativas para lo que necesita. Sin necesidad de registrarse, puede utilizar la búsqueda para filtrar por precio, categorías u otros parámetros.
+3. Un usuario quiere alquilar un artículo, para lo cual ingresa a la publicación en cuestión, puede ver la descripción y el precio del alquiler. Hace click en un botón alquilar y se lo lleva a una página de confirmación. Si el usuario no está logueado, se lo invita a hacerlo o a crear una cuenta. Luego selecciona el medio de pago y un medio de contacto para concretar el alquiler.
