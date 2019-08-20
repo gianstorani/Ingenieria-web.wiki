@@ -3,13 +3,13 @@
 # ENTREGA 1
 
 ## **Justificación del Proyecto:**
-El objetivo del proyecto es brindar un medio para conectar a las personas que necesitan disponer de un bien por un corto período de tiempo, con particulares o empresas que puedan satisfacer esa demanda. Motiva este proyecto la posibilidad de generar un proyecto para un mercado en el cual no existen alternativas online específicamente dedicadas a la concreción de alquileres.
+El objetivo del proyecto es brindar un medio para conectar a las personas que necesitan disponer de un bien por un corto período de tiempo, con particulares o empresas que puedan satisfacer esa demanda. Motiva esto la posibilidad de generar un proyecto para un mercado en el cual no existen alternativas online específicamente dedicadas a la concreción de alquileres.
 
-La comunidad permitirá a los usuarios registrados realizar operaciones de alquiler sobre cualquier bien mueble que sea legal hacerlo y no requiera permisos muy específicos, como ser vehículos o armas de fuego.
+La comunidad permitirá a los usuarios registrados realizar operaciones de alquiler sobre cualquier bien mueble que sea legal hacerlo y no requiera permisos específicos, como ser vehículos o armas de fuego.
 
-Los ofertantes pueden realizar publicaciones en el sitio sobre los diferentes productos que ofrecen, detallando las características del bien, el precio y las condiciones del alquiler. Los usuarios podrán hacer uso de una función de búsqueda para encontrar las publicaciones de aquellos artículos que les interesen, así como comunicarse también con el ofertante y concretar el alquiler y el pago por medio del sitio.
+Los ofertantes pueden realizar publicaciones en el sitio sobre los diferentes productos que ofrecen, detallando las características del bien, el precio y las condiciones del alquiler. Los usuarios podrán hacer uso de una función de búsqueda para encontrar las publicaciones de aquellos artículos que les interesen, así como comunicarse también con el ofertante y concretar el alquiler y la forma de pago por medio del sitio.
 
-El sitio será moderado con la participación de los usuarios que podrán reportar publicaciones o a otros usuarios, para evitar un mal uso del sitio. 
+El sitio será moderado con la participación de los usuarios que podrán reportar publicaciones o a usuarios, para evitar un mal uso. 
 
 ## **Análisis competitivo**
 ### **Alternativas online**
@@ -50,6 +50,7 @@ El sitio será moderado con la participación de los usuarios que podrán report
 
 <p>* Solo tiene productos disponibles en Estados Unidos y en el este de Europa.</p>
 <p>* La interfaz no está bien traducida al español.</p>
+<p>* La aplicación tiene pocas descargas y valoraciones en Play Store y App Store.</p>
 
 ### **Alternativas offline**
 
@@ -94,13 +95,33 @@ radio y diarios.</p>
 4.	Moderador: son los encargados de controlar el contenido del sitio. Puede eliminar preguntas y respuestas, revisar las publicaciones reportadas, eliminarlas, suspender a usuarios temporal o permanentemente, etc. 
 
 ### **Perfiles de usuarios** 
-1. Juan. 20 años. Estudiante. Perdió la calculadora científica el día del examen y necesita conseguir una de urgencia. Accede al sitio desde su celular.
-2. Jimena. 40 años. Encargada de la sección de clientes online de RapiParty, empresa dedicada al alquiler de vajilla y decoración para fiestas de quince, bodas y otras ocasiones especiales. Accede al sitio desde una PC de escritorio.
-3. Rubén. 35 años. Presidente de un club barrial. Necesita alquilar un equipo de sonido para un festejo del Día del Niño que organiza la institución. Accede al sitio desde su celular.
+1.
+* Nombre: Juan Rodríguez
+* Edad: 20 años.
+* Ocupación: Estudiante de 2do año de Ing. en Informática en UCSE-DAR
+* Dirección: Av. Hipólito Yrigoyen 842, Rafaela
+* Situación: Perdió la calculadora científica el día del examen de química y necesita conseguir una de urgencia.
+* Dispositivo: Celular Iphone 8 con IOS 12.4
+
+2.
+* Nombre: Jimena Pérez 
+* Edad: 40 años.
+* Ocupación: Encargada de la sección de clientes online de RapiParty, empresa dedicada al alquiler de vajilla y decoración para fiestas de quince, bodas y otras ocasiones especiales.
+* Dirección: Av. Santa Fe 1350, Rosario
+* Situación: Necesitan expandir las posibilidades de negocio de la empresa en la que trabaja.
+* Dispositivo: Computadora de escritorio con procesador intel celeron n4000, 4gb de ram y 250 gb de almacenamiento, corriendo windows 7
+
+3.
+* Nombre: Rubén Lopez
+* Edad: 35 años.
+* Ocupación: Vendedor de neumáticos y presidente del Club Atlético Juventud de Rafaela.
+* Dirección: Av. Luis Fanti 335
+* Situación: Necesita alquilar un equipo de sonido para el festejo del Día del Niño que organiza la institución. 
+* Dispositivo: Celular Motorola Moto Z play con android 8.0.0
 
 ## **Escenarios de uso**
-1.	Un negocio desea ofrecer su producto en el sitio. Para ello, accede primero a su cuenta ingresando nombre de usuario y contraseña. Allí hace un click en el botón “Nueva Publicación”, que lo lleva a una página con un formulario donde deberá completar con un título, descripción, precio, categorías, imágenes y condiciones de alquiler. También se debe indicar hasta cuándo estará activo el anuncio y tiene la posibilidad de destacar el anuncio (función paga). Si se desea continuar editando la publicación en otro momento, se puede guardar como borrador. Si ya está lista, hace click en “Publicar Ahora!” para finalizar.
+1.	Un negocio desea ofrecer su producto en el sitio. Para ello, accede primero a su cuenta ingresando nombre de usuario y contraseña. Allí hace un click en el botón “Nueva Publicación” que lo lleva a una página con un formulario donde deberá completar con un título, descripción, precio, categoría, imágenes y condiciones de alquiler. También se debe indicar hasta cuándo estará activo el anuncio. Si se desea continuar editando la publicación en otro momento, se puede guardar como borrador. Si ya está lista, hace click en “Publicar Ahora!” para finalizar.
 
-2.	Un potencial comprador desea compara distintas alternativas para lo que necesita. Sin necesidad de registrarse, puede utilizar una barra de búsqueda que provee el sitio para filtrar por precio, categorías u otros parámetros. Allí podrá navegar entre los diferentes artículos, y hacer click en un botón “Alquilar”. En este momento se le pedirá que inicie sesión con los datos de su cuenta, o que cree una cuenta si no está registrado, con mínimos datos personales.
+2.	Un potencial comprador desea comparar distintas alternativas para lo que necesita. Sin necesidad de registrarse, puede utilizar una barra de búsqueda que provee el sitio para filtrar por categoría, precio u otros parámetros. Allí podrá navegar entre los diferentes artículos, y hacer click en el botón “Alquilar”. En este momento se le pedirá que inicie sesión con los datos de su cuenta, o que cree una cuenta si no está registrado, con mínimos datos personales para poder concretar el alquiler.
 
-3.	Un usuario quiere alquilar un artículo, para lo cual ingresa a la publicación en cuestión, puede ver la descripción y el precio del alquiler. Hace click en un botón “Alquilar” y se lo lleva a una página de confirmación. Si el usuario no está logueado, se lo invita a hacerlo o a crear una cuenta. Luego selecciona el medio de pago y un medio de contacto para concretar el alquiler.
+3.	Un usuario logueado quiere alquilar un artículo, para lo cual ingresa a la publicación que desea en cuestión, donde puede ver la descripción y el precio del alquiler. Selecciona el tiempo del alquiler, Hace click en el botón “Alquilar” y al confirmarse se le otorgan los datos de contacto del dueño del artículo para que concreten la operación.
