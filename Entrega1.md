@@ -3,9 +3,13 @@
 # ENTREGA 1
 
 ## **Justificación del Proyecto:**
-El objetivo del proyecto es brindar un medio para conectar a las personas que necesitan disponer de un bien por un corto período de tiempo, con particulares o empresas que puedan satisfacer esa demanda. Así, la comunidad permitirá realizar operaciones de alquiler sobre cualquier bien mueble que sea legal hacerlo y no requiera permisos muy específicos, como ser vehículos o armas de fuego.
+El objetivo del proyecto es brindar un medio para conectar a las personas que necesitan disponer de un bien por un corto período de tiempo, con particulares o empresas que puedan satisfacer esa demanda. Motiva este proyecto la posibilidad de generar un proyecto para un mercado en el cual no existen alternativas online específicamente dedicadas a la concreción de alquileres.
 
-Ofertante y demandante son los que pactarán las características del alquiler (precio, plazo y especificaciones adicionales), y se preverá moderación y sanciones para quien no cumpla con lo acordado o hagan un uso inapropiado de la comunidad. El ofertante también deberá declarar previamente un valor total del objeto en caso de ruptura o perdida.
+La comunidad permitirá a los usuarios registrados realizar operaciones de alquiler sobre cualquier bien mueble que sea legal hacerlo y no requiera permisos muy específicos, como ser vehículos o armas de fuego.
+
+Los ofertantes pueden realizar publicaciones en el sitio sobre los diferentes productos que ofrecen, detallando las características del bien, el precio y las condiciones del alquiler. Los usuarios podrán hacer uso de una función de búsqueda para encontrar las publicaciones de aquellos artículos que les interesen, así como comunicarse también con el ofertante y concretar el alquiler y el pago por medio del sitio.
+
+El sitio será moderado con la participación de los usuarios que podrán reportar publicaciones o a otros usuarios, para evitar un mal uso del sitio. 
 
 ## **Análisis competitivo**
 ### **Alternativas online**
@@ -19,6 +23,8 @@ Ofertante y demandante son los que pactarán las características del alquiler (
 **<p>DESVENTAJAS:</p>**
 <p>* Algunos vendedores pueden considerar las tarifas demasiado elevadas.</p>
 <p>* Hay una gran cantidad de vendedores registrados, lo que hace más difícil destacar.</p>
+<p>* No se dedica específicamente a las operaciones de alquiler, sino a la compra-venta en general.</p>
+
 
 <p>2. Redes sociales, como Facebook y su función Marketplace, donde la gente puede interactuar, ofrecer y solicitar artículos para su préstamo o alquiler.</p>
 
@@ -33,7 +39,17 @@ Ofertante y demandante son los que pactarán las características del alquiler (
 <p>* Algunos vendedores no publican información suficiente.</p>
 <p>* Poca variedad de filtros para búsqueda.</p>
 
-<p>3. Hacemos una mención a la aplicación “Rent4me”, que se encuentra disponible en appstore y google playstore pero no pudimos ver cómo funciona ya que permite una distancia máxima de búsqueda de 999km y no hay ningún artículo publicado en ese rango de distancia.</p>
+<p>3. Aplicaciones como “Rent4Me - Rent Anything you Want”, disponible en App Store y Google Playstore.</p>
+
+**<p>VENTAJAS:</p>**
+<p>* Variedad de productos y ofertas.</p>
+<p>* Permite realizar pagos por tarjeta de crédito.</p>
+<p>* Asistencia personalizada para resolver conflictos y seguro de cobertura.</p>
+
+**<p>DESVENTAJAS:</p>**
+
+<p>* Solo tiene productos disponibles en Estados Unidos y en el este de Europa.</p>
+<p>* La interfaz no está bien traducida al español.</p>
 
 ### **Alternativas offline**
 
@@ -72,10 +88,10 @@ radio y diarios.</p>
 ## **Identificación de usuarios**
 ### **Clases de usuarios**
 
-1.	Visitantes: usuarios ocasionales que pueden navegar, leer y buscar en el sitio sin necesidad de registro. Tienen funciones limitadas.
-2.	Usuario entry-level: ha completado un registro. Tiene acceso a concretar alquileres con un ofertante. Puede publicar anuncios en cantidad mínima.
-3.	Usuario ofertante: Tiene mayores funciones dentro del sitio, como anuncios destacados o publicaciones promocionadas. Paga una comisión de acuerdo a su uso del sitio.
-4.	Moderador: son los encargados de controlar el contenido del sitio.
+1.	Visitantes: usuarios ocasionales que pueden navegar, leer y buscar en el sitio sin necesidad de registrarse. No puede publicar artículos, realizar preguntas en publicaciones o concretar alquileres.
+2.	Usuario Registrado: ha completado un registro con sus datos personales. Tiene acceso a concretar alquileres con un ofertante y preguntar en publicaciones. Puede publicar un anuncio a la vez sin cargo.
+3.	Usuario Ofertante: Tiene las funciones del usuario Registrado y más, como anuncios destacados o publicaciones promocionadas. Paga una comisión de acuerdo a su uso del sitio.
+4.	Moderador: son los encargados de controlar el contenido del sitio. Puede eliminar preguntas y respuestas, revisar las publicaciones reportadas, eliminarlas, suspender a usuarios temporal o permanentemente, etc. 
 
 ### **Perfiles de usuarios** 
 1. Juan. 20 años. Estudiante. Perdió la calculadora científica el día del examen y necesita conseguir una de urgencia. Accede al sitio desde su celular.
@@ -83,6 +99,8 @@ radio y diarios.</p>
 3. Rubén. 35 años. Presidente de un club barrial. Necesita alquilar un equipo de sonido para un festejo del Día del Niño que organiza la institución. Accede al sitio desde su celular.
 
 ## **Escenarios de uso**
-1. Un negocio desea ofrecer su producto en el sitio. Con un usuario previamente logueado, genera una “Nueva Publicación” en la que indica un título, descripción, precio, categorías, imágenes y condiciones de alquiler. También se debe indicar hasta cuándo estará activo el anuncio y tiene la posibilidad de destacar el anuncio (función paga).
-2. Un potencial comprador desea compara distintas alternativas para lo que necesita. Sin necesidad de registrarse, puede utilizar la búsqueda para filtrar por precio, categorías u otros parámetros.
-3. Un usuario quiere alquilar un artículo, para lo cual ingresa a la publicación en cuestión, puede ver la descripción y el precio del alquiler. Hace click en un botón alquilar y se lo lleva a una página de confirmación. Si el usuario no está logueado, se lo invita a hacerlo o a crear una cuenta. Luego selecciona el medio de pago y un medio de contacto para concretar el alquiler.
+1.	Un negocio desea ofrecer su producto en el sitio. Para ello, accede primero a su cuenta ingresando nombre de usuario y contraseña. Allí hace un click en el botón “Nueva Publicación”, que lo lleva a una página con un formulario donde deberá completar con un título, descripción, precio, categorías, imágenes y condiciones de alquiler. También se debe indicar hasta cuándo estará activo el anuncio y tiene la posibilidad de destacar el anuncio (función paga). Si se desea continuar editando la publicación en otro momento, se puede guardar como borrador. Si ya está lista, hace click en “Publicar Ahora!” para finalizar.
+
+2.	Un potencial comprador desea compara distintas alternativas para lo que necesita. Sin necesidad de registrarse, puede utilizar una barra de búsqueda que provee el sitio para filtrar por precio, categorías u otros parámetros. Allí podrá navegar entre los diferentes artículos, y hacer click en un botón “Alquilar”. En este momento se le pedirá que inicie sesión con los datos de su cuenta, o que cree una cuenta si no está registrado, con mínimos datos personales.
+
+3.	Un usuario quiere alquilar un artículo, para lo cual ingresa a la publicación en cuestión, puede ver la descripción y el precio del alquiler. Hace click en un botón “Alquilar” y se lo lleva a una página de confirmación. Si el usuario no está logueado, se lo invita a hacerlo o a crear una cuenta. Luego selecciona el medio de pago y un medio de contacto para concretar el alquiler.
