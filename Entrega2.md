@@ -1,5 +1,7 @@
 Diagrama del flujo de estados de usuarios:
-![](https://i.ibb.co/Sf8SzGm/DF-Estados-Usuarios.jpg)
+
+![](https://i.ibb.co/WGpHxrX/DF-Estados-Usuarios.jpg)
 
 Diagramas del flujo de páginas de registración y activación de usuarios:
+
 ![](https://i.ibb.co/nQRrNgT/DF-Paginas-Registro.jpg)
